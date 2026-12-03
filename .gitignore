@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+
+# Runtime database, JWT secret, and uploaded property images
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+server/data/.jwt_secret
+server/uploads/*
+!server/uploads/.gitkeep
+!server/data/.gitkeep
